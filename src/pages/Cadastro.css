@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* ===== BLOQUEIA SCROLL E FIXA A TELA ===== */
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;   /* ← impede rolagem TOTAL */
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== TELONA DE FUNDO ===== */
+.cadastro-page {
+  width: 100%;
+  height: 100vh;
+  background: #250046; /* fundo igual ao modelo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+  position: fixed;   /* ← garante tela fixa */
+  top: 0;
+  left: 0;
+}
+
+/* ===== CARD ===== */
+.cadastro-card {
+  background: #6f50a6;
+  width: 400px;
+  padding: 50px 80px;
+  border-radius: 45px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* ===== TÍTULO ===== */
+.cadastro-title {
+  color: white;
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 45px;
+}
+
+/* ===== INPUTS ===== */
+.cadastro-input-group {
+  border: 2px solid rgba(255,255,255,0.7);
+  padding: 10px 25px;
+  margin: 15px auto;
+  width: 60%;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.cadastro-input-group input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 15px;   /* ← mantém o texto digitado no mesmo tamanho */
+  font-style: italic;
+}
+
+.cadastro-input-group input::placeholder {
+  color: rgba(255,255,255,0.8);
+  font-style: italic;
+  font-size: 15px;   /* ← define o mesmo tamanho para todos */
+}
+
+
+/* ===== BOTÃO CADASTRAR ===== */
+.cadastro-btn {
+  background: #2c004b;
+  color: white;
+  border: none;
+  padding: 13px 45px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 35px;
+  float: right;
+  margin-right: -30px;
+  transition: 0.2s ease;
+}
+
+.cadastro-btn:hover {
+  transform: scale(1.05);
+}
+
